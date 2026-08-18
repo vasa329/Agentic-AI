@@ -1,5 +1,6 @@
 #swap
 def swap(a,b):
+    a,b=b,a
     return b,a
 
 #converting a string into upper(),lower(),title()
