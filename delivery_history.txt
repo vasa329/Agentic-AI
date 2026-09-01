@@ -1,0 +1,5 @@
+Shipment ID: 345
+Package ID: 234
+Status: Dispatched
+Shipping Charge: 500
+--------------------------
